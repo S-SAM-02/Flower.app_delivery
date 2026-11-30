@@ -1,75 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');:root{--ink:#26332b;--muted:#758078;--cream:#f4f2eb;--paper:#fffefa;--sage:#a1a989;--forest:#293e31;--line:#e5e6de}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}.top{background:rgba(255,254,250,.96);border-bottom:1px solid var(--line);padding:16px max(18px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between}.brand{font:500 30px 'Playfair Display',serif;color:var(--forest)}.tag{font-size:10px;letter-spacing:1.7px;color:#78836e}.wrap{max-width:1180px;margin:auto;padding:25px}.hero{background:linear-gradient(110deg,rgba(28,49,36,.94),rgba(70,91,64,.8)),url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=80') center/cover;color:white;padding:32px;border-radius:3px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 18px 45px rgba(34,49,37,.12)}.hero h1{font:400 42px 'Playfair Display',serif;margin:7px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:20px 0}.stat,.card{background:#fffefa;border:1px solid var(--line);padding:19px;border-radius:3px;box-shadow:0 8px 24px rgba(34,49,37,.04)}.stat span{font-size:12px;color:var(--muted)}.stat b{display:block;font:400 34px 'Playfair Display',serif;color:var(--forest);margin-top:6px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}.filters button,.btn{background:#fff;border:1px solid #d8ded3;padding:9px 14px;border-radius:3px;color:#405143;cursor:pointer}.filters .active,.primary{background:var(--forest);color:white;border-color:var(--forest)}.order{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}.muted{color:var(--muted);font-size:12px}.pill{display:inline-block;background:#eaf0e4;color:#53684f;border-radius:2px;padding:5px 9px;font-size:11px}.details{background:#f3f4ed;padding:13px;margin-top:10px;font-size:13px;line-height:1.55}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.empty{text-align:center;padding:50px;color:var(--muted)}.map{height:145px;margin-top:12px;background:#e5e9df;display:grid;place-items:center;color:#68786a;border:1px solid #d9dfd4}.card h2{font:400 31px 'Playfair Display',serif;margin:0}.brand-tag{letter-spacing:1.5px;font-size:10px;color:#829078}@media(max-width:700px){.wrap{padding:12px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:21px;display:block}.hero h1{font-size:35px}.order{grid-template-columns:1fr}.top{padding:13px}.actions .btn{font-size:12px}}
-/* Petal premium depth system — Figma-aligned 3D perspective */
-:root{--petal-shadow:0 18px 42px rgba(38,58,43,.10),0 4px 12px rgba(38,58,43,.06);--petal-shadow-hover:0 28px 56px rgba(38,58,43,.16),0 8px 18px rgba(38,58,43,.08)}
-html{perspective:1600px}
-button,.btn,.primary,.secondary,.sign-in,.bag-button{transform-style:preserve-3d;transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s,background .2s}
-button:hover,.btn:hover,.primary:hover,.secondary:hover,.sign-in:hover,.bag-button:hover{transform:translateY(-3px) rotateX(3deg);box-shadow:0 12px 24px rgba(34,57,42,.13)}
-button:active,.btn:active,.primary:active,.secondary:active{transform:translateY(1px) scale(.985)}
-.product-card,.kpi,.card,.stat,.occasion,.hero-copy,.hero-art,.custom-intro,.customizer,.bulk-section,.sheet,.order,.map{transform-style:preserve-3d;transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s}
-.product-card,.kpi,.card,.stat{box-shadow:var(--petal-shadow)}
-.product-card:hover,.kpi:hover,.card:hover,.stat:hover{transform:translateY(-5px) rotateX(1.2deg);box-shadow:var(--petal-shadow-hover)}
-.hero-copy,.hero-art{box-shadow:var(--petal-shadow)}
-.product-photo,.hero-art,.occasion{overflow:hidden}
-.product-photo img,.hero-art{transform:translateZ(0);transition:transform .5s cubic-bezier(.2,.7,.2,1),filter .5s}
-.product-card:hover .product-photo img{transform:scale(1.07) translateZ(16px)}
-.occasion{box-shadow:0 12px 26px rgba(37,56,42,.14)}
-.occasion:hover{transform:translateY(-5px) rotateX(2deg) rotateY(-1deg);box-shadow:0 22px 36px rgba(37,56,42,.2)}
-.sheet{box-shadow:0 -18px 52px rgba(0,0,0,.22)}
-:focus-visible{outline:2px solid var(--olive,var(--sage));outline-offset:3px}
-@media(prefers-reduced-motion:reduce){html{perspective:none}*,*::before,*::after{transform:none!important;transition:none!important}}
-
-/* Expanded Figma screen navigation and persistent shell treatment */
-.screen-nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
-.screen-nav a,.screen-nav button{border:1px solid var(--line,#e5e6de);background:rgba(255,254,250,.82);color:var(--ink,#26332b);padding:9px 13px;text-decoration:none;border-radius:3px;font-size:12px}
-.screen-nav a[aria-current="page"],.screen-nav button.active{background:var(--forest,var(--ink));color:#fff}
-.screen-section{scroll-margin-top:95px}
-.screen-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.screen-panel{background:var(--paper,#fffefa);border:1px solid var(--line,#e5e6de);padding:20px;box-shadow:var(--petal-shadow)}
-.screen-panel h2,.screen-panel h3{font-family:'Playfair Display',serif;font-weight:500}
-.screen-panel p{line-height:1.6}
-.screen-panel img{max-width:100%;display:block;object-fit:cover}
-.screen-toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.screen-table{width:100%;border-collapse:collapse}
-.screen-table th,.screen-table td{padding:12px 10px;border-bottom:1px solid var(--line,#e5e6de);text-align:left;font-size:12px}
-.screen-table th{color:var(--muted,#758078);letter-spacing:.06em}
-@media(max-width:700px){.screen-grid{grid-template-columns:1fr}.screen-nav{overflow:auto;flex-wrap:nowrap}.screen-nav a,.screen-nav button{white-space:nowrap}}
-
-/* Hoovik shared brand system */
-:root{--ink:#183c2d;--muted:#6d786f;--cream:#fff5f7;--paper:#fffdfb;--sage:#fce4ec;--forest:#173e2e;--line:#f0c9d8}
-body{background:#fff8fa;color:#183c2d}
-.sidebar{background:#173e2e}
-.brand{color:#fff;font-style:italic}
-.head h1,.card h2,.kpi b,.stat b{color:#a8004f}
-.primary,.nav button.active,.filters .active{background:#c9005a;border-color:#c9005a}
-.pill{background:#fde4ee;color:#a8004f}
-.card,.kpi,.stat{border-color:#f0d5df;box-shadow:0 8px 24px rgba(168,0,79,.06)}
-.btn{border-radius:18px}
-.hoovik-logo{width:32px;height:32px;vertical-align:middle;margin-right:8px;object-fit:contain}.brand{display:flex;align-items:center;gap:6px}
-
-
-/* Hoovik brand alignment — matching customer storefront */
-:root{--ink:#321b27;--muted:#806d73;--cream:#fff5f7;--paper:#fffdfb;--sage:#fbe2eb;--forest:#173e2e;--line:#f0cbd8}
-body{background:#fff8fa;color:#321b27;font-family:'DM Sans',sans-serif}
-.sidebar,.top{background:#fffaf8;border-bottom:1px solid #f0d4df}
-.sidebar{border-right:1px solid #f0d4df}
-.brand{color:#9f0049;font:italic 700 30px Georgia,serif}
-.side-sub,.tag,.brand-tag{color:#a0004b}
-.nav button{border-radius:12px;color:#674650}
-.nav button.active{background:#c50058;color:#fff}
-.main{background:#fff8fa}
-.head h1,.card h2,.kpi b,.stat b{color:#a5004b}
-.card,.kpi,.stat{border:1px solid #f0d5df;border-radius:16px;background:#fffdfb;box-shadow:0 8px 24px #a0004b0b}
-.btn{border-radius:24px;border:1px solid #e8c4d2;background:#fff8fa;color:#8f1647}
-.primary,.filters .active{background:#c50058;color:#fff;border-color:#c50058}
-.pill{background:#fde4ee;color:#a0004b;border-radius:20px}
-.table-wrap{width:100%;overflow-x:auto}
-table{min-width:700px;width:100%;border-collapse:collapse}
-th,td{padding:12px 10px;border-bottom:1px solid #f0dce3;text-align:left;font-size:12px}
-th{color:#9b6679;letter-spacing:.06em;font-size:10px}
-.hero{border-radius:18px;background:linear-gradient(110deg,#173e2e,#39734b);box-shadow:0 14px 30px #173e2e20}
-.hero h1{color:#fff}
-.details{border-radius:12px;background:#fff1f5}
-.map{border-radius:12px;background:#fce6ee}
-.hoovik-logo{width:36px;height:36px;object-fit:contain;vertical-align:middle;margin-right:8px}
-@media(max-width:760px){.sidebar{position:static;width:auto;padding:14px;display:block}.nav{display:flex;gap:6px;overflow-x:auto}.nav button{white-space:nowrap;flex:0 0 auto}.main{padding:14px}.head{gap:12px;align-items:flex-start}.head h1{font-size:26px}.kpis,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.card{padding:15px}.hero{padding:22px}.hero h1{font-size:32px}.order{grid-template-columns:1fr}.actions{flex-wrap:wrap}.filters{overflow-x:auto;flex-wrap:nowrap}.filters button{white-space:nowrap}}
-@media(max-width:420px){.kpis,.stats{grid-template-columns:1fr 1fr;gap:8px}.kpi,.stat{padding:12px}.kpi b,.stat b{font-size:25px}.nav button{font-size:11px;padding:9px 10px}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--wine:#a00049;--pink:#c50058;--leaf:#1b5b31;--ink:#321b27;--muted:#806d73;--paper:#fffdfb;--bg:#fff7fa;--line:#f0cbd8;--soft:#fde7ef;--shadow:0 8px 24px #a0004b0b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}button,input{font:inherit}button{cursor:pointer;transition:transform .18s,box-shadow .18s}button:hover{transform:translateY(-1px)}button:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px max(16px,calc((100% - 1180px)/2));background:#fffaf8;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:8px;color:var(--wine);font:italic 700 29px Georgia,serif}.hoovik-logo{width:36px;height:36px;object-fit:contain}.tag,.brand-tag{color:#a0004b;font-size:10px;letter-spacing:1.3px}.wrap{max-width:1180px;margin:auto;padding:24px}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:30px;border-radius:20px;background:linear-gradient(110deg,#173e2e,#39734b);color:#fff;box-shadow:0 14px 30px #173e2e20}.hero h1{margin:8px 0;font:700 40px Georgia,serif;color:#fff}.hero .tag{color:#fbe4ec}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}.stat,.card{padding:19px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow)}.stat span{font-size:12px;color:var(--muted)}.stat b{display:block;margin-top:6px;color:var(--wine);font:700 32px Georgia,serif}
+.card h2{margin:0;color:var(--wine);font:700 29px Georgia,serif}.muted{color:var(--muted);font-size:12px;line-height:1.55}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}.filters button,.btn{padding:9px 14px;border:1px solid #e8c4d2;border-radius:24px;background:#fff;color:#8f1647;font-size:12px}.filters .active,.primary{background:var(--pink);color:#fff;border-color:var(--pink)}.order{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}.order:last-child{border-bottom:0}.pill{display:inline-block;padding:5px 10px;border-radius:20px;background:#fde4ee;color:#a00049;font-size:11px}.details{margin-top:10px;padding:13px;border-radius:12px;background:#fff1f5;font-size:13px;line-height:1.55}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.empty{text-align:center;padding:45px 20px;color:var(--muted);line-height:1.6}.map{display:grid;place-items:center;height:145px;margin-top:12px;border:1px solid #f0d4df;border-radius:12px;background:linear-gradient(135deg,#fff1f5,#e8f1e6);color:#68786a;font-size:12px}
+@media(max-width:760px){.top{padding:13px 16px}.wrap{padding:14px}.hero{display:block;padding:22px}.hero h1{font-size:32px}.hero .btn{margin-top:15px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.order{grid-template-columns:1fr}.card{padding:15px}.filters{overflow-x:auto;flex-wrap:nowrap}.filters button{white-space:nowrap}}
+@media(max-width:430px){.brand{font-size:25px}.hoovik-logo{width:31px;height:31px}.stats{grid-template-columns:1fr 1fr}.stat{padding:13px}.stat b{font-size:26px}.hero h1{font-size:29px}.actions .btn{font-size:11px;padding:9px 10px}}
