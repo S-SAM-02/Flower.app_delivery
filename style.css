@@ -45,3 +45,31 @@ body{background:#fff8fa;color:#183c2d}
 .card,.kpi,.stat{border-color:#f0d5df;box-shadow:0 8px 24px rgba(168,0,79,.06)}
 .btn{border-radius:18px}
 .hoovik-logo{width:32px;height:32px;vertical-align:middle;margin-right:8px;object-fit:contain}.brand{display:flex;align-items:center;gap:6px}
+
+
+/* Hoovik brand alignment — matching customer storefront */
+:root{--ink:#321b27;--muted:#806d73;--cream:#fff5f7;--paper:#fffdfb;--sage:#fbe2eb;--forest:#173e2e;--line:#f0cbd8}
+body{background:#fff8fa;color:#321b27;font-family:'DM Sans',sans-serif}
+.sidebar,.top{background:#fffaf8;border-bottom:1px solid #f0d4df}
+.sidebar{border-right:1px solid #f0d4df}
+.brand{color:#9f0049;font:italic 700 30px Georgia,serif}
+.side-sub,.tag,.brand-tag{color:#a0004b}
+.nav button{border-radius:12px;color:#674650}
+.nav button.active{background:#c50058;color:#fff}
+.main{background:#fff8fa}
+.head h1,.card h2,.kpi b,.stat b{color:#a5004b}
+.card,.kpi,.stat{border:1px solid #f0d5df;border-radius:16px;background:#fffdfb;box-shadow:0 8px 24px #a0004b0b}
+.btn{border-radius:24px;border:1px solid #e8c4d2;background:#fff8fa;color:#8f1647}
+.primary,.filters .active{background:#c50058;color:#fff;border-color:#c50058}
+.pill{background:#fde4ee;color:#a0004b;border-radius:20px}
+.table-wrap{width:100%;overflow-x:auto}
+table{min-width:700px;width:100%;border-collapse:collapse}
+th,td{padding:12px 10px;border-bottom:1px solid #f0dce3;text-align:left;font-size:12px}
+th{color:#9b6679;letter-spacing:.06em;font-size:10px}
+.hero{border-radius:18px;background:linear-gradient(110deg,#173e2e,#39734b);box-shadow:0 14px 30px #173e2e20}
+.hero h1{color:#fff}
+.details{border-radius:12px;background:#fff1f5}
+.map{border-radius:12px;background:#fce6ee}
+.hoovik-logo{width:36px;height:36px;object-fit:contain;vertical-align:middle;margin-right:8px}
+@media(max-width:760px){.sidebar{position:static;width:auto;padding:14px;display:block}.nav{display:flex;gap:6px;overflow-x:auto}.nav button{white-space:nowrap;flex:0 0 auto}.main{padding:14px}.head{gap:12px;align-items:flex-start}.head h1{font-size:26px}.kpis,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.card{padding:15px}.hero{padding:22px}.hero h1{font-size:32px}.order{grid-template-columns:1fr}.actions{flex-wrap:wrap}.filters{overflow-x:auto;flex-wrap:nowrap}.filters button{white-space:nowrap}}
+@media(max-width:420px){.kpis,.stats{grid-template-columns:1fr 1fr;gap:8px}.kpi,.stat{padding:12px}.kpi b,.stat b{font-size:25px}.nav button{font-size:11px;padding:9px 10px}}
