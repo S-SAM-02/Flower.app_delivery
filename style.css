@@ -33,3 +33,14 @@ button:active,.btn:active,.primary:active,.secondary:active{transform:translateY
 .screen-table th,.screen-table td{padding:12px 10px;border-bottom:1px solid var(--line,#e5e6de);text-align:left;font-size:12px}
 .screen-table th{color:var(--muted,#758078);letter-spacing:.06em}
 @media(max-width:700px){.screen-grid{grid-template-columns:1fr}.screen-nav{overflow:auto;flex-wrap:nowrap}.screen-nav a,.screen-nav button{white-space:nowrap}}
+
+/* Hoovik shared brand system */
+:root{--ink:#183c2d;--muted:#6d786f;--cream:#fff5f7;--paper:#fffdfb;--sage:#fce4ec;--forest:#173e2e;--line:#f0c9d8}
+body{background:#fff8fa;color:#183c2d}
+.sidebar{background:#173e2e}
+.brand{color:#fff;font-style:italic}
+.head h1,.card h2,.kpi b,.stat b{color:#a8004f}
+.primary,.nav button.active,.filters .active{background:#c9005a;border-color:#c9005a}
+.pill{background:#fde4ee;color:#a8004f}
+.card,.kpi,.stat{border-color:#f0d5df;box-shadow:0 8px 24px rgba(168,0,79,.06)}
+.btn{border-radius:18px}
