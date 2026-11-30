@@ -44,3 +44,4 @@ body{background:#fff8fa;color:#183c2d}
 .pill{background:#fde4ee;color:#a8004f}
 .card,.kpi,.stat{border-color:#f0d5df;box-shadow:0 8px 24px rgba(168,0,79,.06)}
 .btn{border-radius:18px}
+.hoovik-logo{width:32px;height:32px;vertical-align:middle;margin-right:8px;object-fit:contain}.brand{display:flex;align-items:center;gap:6px}
